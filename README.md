@@ -107,7 +107,7 @@ Unicorn_Magic_Calculator/
 | `click.wav`   | Button click sound effect                  |
 | `README.md`   | Project documentation                      |
 
-## 🖥️ Dashboard / Model / Output
+## 🖥️ Dashboard / Output
 
 ### 🦄 Calculator Interface
 
