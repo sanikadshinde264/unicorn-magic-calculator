@@ -192,7 +192,7 @@ You can also open the project in **Visual Studio Code** and use the **Live Serve
 
 ## 🌐 Live Deployment
 
-> 🚀 **Live Demo:** [Add your deployed GitHub Pages link here.](https://sanikadshinde264.github.io/Unicorn_Magic_Calculator)
+> 🚀 **Live Demo:** [🦄 Unicorn Magic Calculator](https://sanikadshinde264.github.io/Unicorn_Magic_Calculator)
 
 
 ## 🔮 Future Work
