@@ -29,14 +29,6 @@ This project aims to create a calculator that is not only functional but also **
 * 📱 Responsive design
 * 💻 Beginner-friendly project structure
 
-## 📊 Dataset
-
-> **Not Applicable**
-
-This project does not use a dataset because it is a frontend-based calculator application.
-
-All calculations are performed dynamically using **JavaScript** based on the values entered by the user.
-
 ## 🛠️ Tools & Technologies
 
 | Technology       | Purpose                                    |
@@ -48,7 +40,7 @@ All calculations are performed dynamically using **JavaScript** based on the val
 | 🖼️ PNG          | Unicorn visual asset                       |
 | ⭐ CSS Animations | Floating stars and visual effects          |
 
-## ⚙️ Methods / Methodology
+## Methodology
 
 The project was developed using the following steps:
 
