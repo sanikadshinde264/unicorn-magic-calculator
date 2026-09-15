@@ -85,7 +85,7 @@ Added visual celebration effects after successful calculations to make the appli
 ## 📁 Project Directory Structure
 
 ```text
-Unicorn_Magic_Calculator/
+unicorn-magic-calculator/
 │
 ├── index.html
 ├── style.css
@@ -162,7 +162,7 @@ git clone <your-repository-url>
 ### 2️⃣ Open the Project Folder
 
 ```bash
-cd Unicorn_Magic_Calculator
+cd unicorn-magic-calculator
 ```
 
 ### 3️⃣ Check Project Files
@@ -192,7 +192,7 @@ You can also open the project in **Visual Studio Code** and use the **Live Serve
 
 ## 🌐 Live Deployment
 
-> 🚀 **Live Demo:** [🦄 Unicorn Magic Calculator](https://sanikadshinde264.github.io/Unicorn_Magic_Calculator)
+> 🚀 **Live Demo:** [🦄 Unicorn Magic Calculator](https://sanikadshinde264.github.io/unicorn-magic-calculator)
 
 
 ## 🔮 Future Work
