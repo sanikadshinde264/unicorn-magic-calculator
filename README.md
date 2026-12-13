@@ -80,7 +80,7 @@ Open `index.html` in your browser, or right-click it in Visual Studio Code and s
 
 **Sanika Shinde**
 
-- 📧 **Email:** [sanikadshinde264@gmail.com](mailto:sanikadeepakshinde@gmail.com)
+- 📧 **Email:** [sanikadeepakshinde@gmail.com](mailto:sanikadeepakshinde@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/sanikadshinde264](https://www.linkedin.com/in/sanikadshinde264)
 - 🐙 **GitHub:** [github.com/sanikadshinde264](https://github.com/sanikadshinde264)
 
